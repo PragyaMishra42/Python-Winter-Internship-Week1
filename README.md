@@ -19,7 +19,7 @@ Python-Winter-Internship-Week1/
 ├── multiplication_table.py
 ├── student_class_analysis.py
 ├── guess_the_number.py
-├── Week2_Internship_Report.docx
+├── Week2_Internship_Report_Final.docx
 └── screenshots/
     ├── calculator_output.png
     ├── student_marks_output.png
@@ -56,8 +56,8 @@ python student_marks.py
 
 ## Week 2: Loops and Lists
 
-**Week 2 Notebook:** `Python_Internship_Week2.ipynb` (Google Colab compatible)  
-**Week 2 Report:** `Week2_Internship_Report.docx`
+**Live Google Colab Notebook (Week 2):** [Open Week 2 in Google Colab](https://colab.research.google.com/drive/1eOjd6PzRitFlFSXNjmflFFGS6azNmKKw?usp=sharing)  
+**Week 2 Final Report:** `Week2_Internship_Report_Final.docx`
 
 ### Objectives Completed
 1. **Multiplication Table (`multiplication_table.py`):** Prompts the user for a number and prints its multiplication table (`1` to `10`) using a `for` loop.
@@ -72,9 +72,10 @@ python guess_the_number.py
 ```
 
 ### Google Colab Instructions (Week 2)
-1. Open [Google Colab](https://colab.research.google.com/) and upload `Python_Internship_Week2.ipynb` (or open directly from GitHub).
+- **Direct Google Colab Link:** https://colab.research.google.com/drive/1eOjd6PzRitFlFSXNjmflFFGS6azNmKKw?usp=sharing
+
+1. Open the direct Google Colab link above (or upload `Python_Internship_Week2.ipynb` via **File → Upload notebook** in [Google Colab](https://colab.research.google.com/)).
 2. Click **Connect** to start a Python 3 runtime and execute each cell top-to-bottom (`Shift + Enter`).
-3. Once executed, copy your shareable Colab link into Section 4 of `Week2_Internship_Report.docx`.
 
 ### Week 2 Output Screenshots
 - **Multiplication Table (`multiplication_table.py`):**
