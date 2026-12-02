@@ -2,7 +2,9 @@
 
 ## Project Overview
 
-This repository contains the completed **Week 1** deliverables for the **Python Winter Internship**, covering Python fundamentals, interactive command-line programming, Google Colab notebook integration, tested output screenshots, and a formatted internship report.
+This repository contains the completed **Week 1** deliverables for the **Python Winter Internship**, covering Python fundamentals, interactive command-line programming, Google Colab notebook execution, tested output screenshots, and the finalized internship report.
+
+**Live Google Colab Notebook:** [Open in Google Colab](https://colab.research.google.com/drive/1WdEJYbAQcr9mQuKvVOP-fkXpzaZ-bdC6?usp=sharing)
 
 ---
 
@@ -33,8 +35,8 @@ This repository contains the completed **Week 1** deliverables for the **Python 
 | `40%` – `59.99%` | **D** |
 | Below `40%` | **Fail** |
 
-### Objective 4: Final Report (`Week1_Internship_Report.docx`)
-- A formatted **3-page** Word report containing the internship heading, Python basics summary and official tutorial link, complete source code for both programs, actual tested output screenshots, and a Google Colab link placeholder.
+### Objective 4: Final Report (`Week1_Internship_Report_Final.docx`)
+- A formatted **3-page** Word report containing the internship heading, Python basics summary and official tutorial link, complete source code for both programs, actual tested output screenshots, and the live Google Colab notebook link.
 
 ---
 
@@ -54,6 +56,7 @@ Python-Winter-Internship-Week1/
 ├── Python_Internship_Week1.ipynb
 ├── README.md
 ├── Week1_Internship_Report.docx
+├── Week1_Internship_Report_Final.docx
 ├── calculator.py
 ├── student_marks.py
 ├── .gitignore
@@ -88,12 +91,12 @@ Python-Winter-Internship-Week1/
 
 ## Google Colab Notebook Instructions
 
-1. Open [Google Colab](https://colab.research.google.com/).
-2. Choose **File → Upload notebook** (or open directly via GitHub in Colab by selecting the **GitHub** tab and entering `https://github.com/PragyaMishra42/Python-Winter-Internship-Week1`).
-3. Select `Python_Internship_Week1.ipynb`.
-4. Click **Connect** (top-right) to start a Colab Python 3 runtime.
-5. Run each cell top-to-bottom using the **Play** button (`Shift + Enter`), entering interactive inputs when prompted by `calculator.py` and `student_marks.py`.
-6. *(Optional)* To update the placeholder in `Week1_Internship_Report.docx`, click **Share** in Google Colab, copy your shareable link, and paste it into Section 5 of the report.
+- **Direct Google Colab Link:** https://colab.research.google.com/drive/1WdEJYbAQcr9mQuKvVOP-fkXpzaZ-bdC6?usp=sharing
+
+To run the notebook in Google Colab:
+1. Open the direct Google Colab link above (or upload `Python_Internship_Week1.ipynb` via **File → Upload notebook** in [Google Colab](https://colab.research.google.com/)).
+2. Click **Connect** in the top-right corner to allocate a Python 3 runtime.
+3. Execute each cell top-to-bottom using the **Play** button (`Shift + Enter`), providing interactive inputs when prompted by the calculator and student marks cells.
 
 ---
 
