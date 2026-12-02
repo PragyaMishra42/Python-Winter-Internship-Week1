@@ -1,51 +1,6 @@
-# Python Winter Internship — Week 1 Assignment
+# Python Winter Internship — Pragya Kumari
 
-## Project Overview
-
-This repository contains the completed **Week 1** deliverables for the **Python Winter Internship**, covering Python fundamentals, interactive command-line programming, Google Colab notebook execution, tested output screenshots, and the finalized internship report.
-
-**Live Google Colab Notebook:** [Open in Google Colab](https://colab.research.google.com/drive/1WdEJYbAQcr9mQuKvVOP-fkXpzaZ-bdC6?usp=sharing)
-
----
-
-## Objectives
-
-### Objective 1: Python Basics (Google Colab)
-- Reference the official Python tutorial: [An Informal Introduction to Python](https://docs.python.org/3/tutorial/introduction.html)
-- Concise (~100-word) explanation and runnable demonstration of:
-  1. **Variables**
-  2. **Data Types** (`int`, `float`, `str`, `bool`)
-  3. **If-Else Statements**
-
-### Objective 2: Calculator Program (`calculator.py`)
-- Prompts the user to enter two numbers and an arithmetic operator (`+`, `-`, `*`, `/`).
-- Performs the selected operation and prints a formatted result.
-- Validates numeric and operator inputs and displays a clear error message on division by zero (`Error: Division by zero is not allowed.`).
-
-### Objective 3: Student Marks & Grade Program (`student_marks.py`)
-- Accepts marks for **5 subjects** (assuming 100 maximum marks per subject, 500 total marks).
-- Calculates total marks and overall percentage.
-- Assigns a grade (`A`, `B`, `C`, `D`, or `Fail`) using the documented grade boundaries:
-
-| Percentage Range | Grade |
-| :--- | :--- |
-| `90%` – `100%` | **A** |
-| `75%` – `89.99%` | **B** |
-| `60%` – `74.99%` | **C** |
-| `40%` – `59.99%` | **D** |
-| Below `40%` | **Fail** |
-
-### Objective 4: Final Report (`Week1_Internship_Report_Final.docx`)
-- A formatted **3-page** Word report containing the internship heading, Python basics summary and official tutorial link, complete source code for both programs, actual tested output screenshots, and the live Google Colab notebook link.
-
----
-
-## Technologies Used
-
-- **Language:** Python 3 (tested locally on Python 3.11.9)
-- **Notebook Environment:** Google Colab / Jupyter Notebook (`.ipynb`, `nbformat` v4)
-- **Libraries Used for Deliverables:** `python-docx` (Word report generation), `Pillow` (terminal output screenshot rendering)
-- **Version Control:** Git & GitHub
+This repository contains the completed weekly assignments, Google Colab notebooks, tested Python scripts, output screenshots, and reports for the **Python Winter Internship**.
 
 ---
 
@@ -53,57 +8,86 @@ This repository contains the completed **Week 1** deliverables for the **Python 
 
 ```text
 Python-Winter-Internship-Week1/
-├── Python_Internship_Week1.ipynb
 ├── README.md
-├── Week1_Internship_Report.docx
-├── Week1_Internship_Report_Final.docx
+├── .gitignore
+├── Python_Internship_Week1.ipynb
 ├── calculator.py
 ├── student_marks.py
-├── .gitignore
+├── Week1_Internship_Report.docx
+├── Week1_Internship_Report_Final.docx
+├── Python_Internship_Week2.ipynb
+├── multiplication_table.py
+├── student_class_analysis.py
+├── guess_the_number.py
+├── Week2_Internship_Report.docx
 └── screenshots/
     ├── calculator_output.png
-    └── student_marks_output.png
+    ├── student_marks_output.png
+    ├── multiplication_table_output.png
+    ├── student_class_analysis_output.png
+    └── guess_the_number_output.png
 ```
 
 ---
 
-## How to Run the Programs Locally
+## Week 1: Python Basics, Calculator & Student Marks
 
-1. Ensure **Python 3.10+** is installed:
-   ```bash
-   python --version
-   ```
-2. Clone this repository and navigate into the project folder:
-   ```bash
-   git clone https://github.com/PragyaMishra42/Python-Winter-Internship-Week1.git
-   cd Python-Winter-Internship-Week1
-   ```
-3. Run the **Calculator Program**:
-   ```bash
-   python calculator.py
-   ```
-4. Run the **Student Marks Program**:
-   ```bash
-   python student_marks.py
-   ```
+**Live Google Colab Notebook (Week 1):** [Open Week 1 in Google Colab](https://colab.research.google.com/drive/1WdEJYbAQcr9mQuKvVOP-fkXpzaZ-bdC6?usp=sharing)
 
----
+### Objectives Completed
+1. **Python Basics:** Summary (~100 words) of variables, data types (`int`, `float`, `str`, `bool`), and `if-else` statements with the [Official Python Tutorial Reference](https://docs.python.org/3/tutorial/introduction.html) in `Python_Internship_Week1.ipynb`.
+2. **Calculator Program (`calculator.py`):** Prompts for two numbers and an operator (`+`, `-`, `*`, `/`), prints the result, and handles division by zero.
+3. **Student Marks & Grade Program (`student_marks.py`):** Accepts marks in 5 subjects (100 marks max each, 500 total), computes total and percentage, and assigns grades (`90%+` A, `75%–89.99%` B, `60%–74.99%` C, `40%–59.99%` D, `<40%` Fail).
+4. **Final Report:** `Week1_Internship_Report_Final.docx` (and original `Week1_Internship_Report.docx`).
 
-## Google Colab Notebook Instructions
+### How to Run Week 1 Programs Locally
+```bash
+python calculator.py
+python student_marks.py
+```
 
-- **Direct Google Colab Link:** https://colab.research.google.com/drive/1WdEJYbAQcr9mQuKvVOP-fkXpzaZ-bdC6?usp=sharing
-
-To run the notebook in Google Colab:
-1. Open the direct Google Colab link above (or upload `Python_Internship_Week1.ipynb` via **File → Upload notebook** in [Google Colab](https://colab.research.google.com/)).
-2. Click **Connect** in the top-right corner to allocate a Python 3 runtime.
-3. Execute each cell top-to-bottom using the **Play** button (`Shift + Enter`), providing interactive inputs when prompted by the calculator and student marks cells.
+### Week 1 Output Screenshots
+- **Calculator (`calculator.py`):**
+  ![Calculator Program Output](screenshots/calculator_output.png)
+- **Student Marks (`student_marks.py`):**
+  ![Student Marks Program Output](screenshots/student_marks_output.png)
 
 ---
 
-## Tested Program Output Screenshots
+## Week 2: Loops and Lists
 
-### Calculator Program (`calculator.py`)
-![Calculator Program Output](screenshots/calculator_output.png)
+**Week 2 Notebook:** `Python_Internship_Week2.ipynb` (Google Colab compatible)  
+**Week 2 Report:** `Week2_Internship_Report.docx`
 
-### Student Marks Program (`student_marks.py`)
-![Student Marks Program Output](screenshots/student_marks_output.png)
+### Objectives Completed
+1. **Multiplication Table (`multiplication_table.py`):** Prompts the user for a number and prints its multiplication table (`1` to `10`) using a `for` loop.
+2. **Student Lists & Class Analysis (`student_class_analysis.py`):** Stores names and marks of **10 students** in lists and prints the **topper**, **lowest scorer**, **class average**, and **number of students scoring above average**.
+3. **Guess the Number Game (`guess_the_number.py`):** Uses a `while` loop and the `random` module (`1`–`100`) to display **Too High** or **Too Low**, count attempts, and report the number of tries when guessed correctly.
+
+### How to Run Week 2 Programs Locally
+```bash
+python multiplication_table.py
+python student_class_analysis.py
+python guess_the_number.py
+```
+
+### Google Colab Instructions (Week 2)
+1. Open [Google Colab](https://colab.research.google.com/) and upload `Python_Internship_Week2.ipynb` (or open directly from GitHub).
+2. Click **Connect** to start a Python 3 runtime and execute each cell top-to-bottom (`Shift + Enter`).
+3. Once executed, copy your shareable Colab link into Section 4 of `Week2_Internship_Report.docx`.
+
+### Week 2 Output Screenshots
+- **Multiplication Table (`multiplication_table.py`):**
+  ![Multiplication Table Output](screenshots/multiplication_table_output.png)
+- **Student Class Analysis (`student_class_analysis.py`):**
+  ![Student Class Analysis Output](screenshots/student_class_analysis_output.png)
+- **Guess the Number (`guess_the_number.py`):**
+  ![Guess the Number Output](screenshots/guess_the_number_output.png)
+
+---
+
+## Technologies Used
+- **Language:** Python 3 (tested locally on Python 3.11.9)
+- **Notebooks:** Google Colab / Jupyter Notebook (`.ipynb`, `nbformat` v4)
+- **Libraries for Reports & Visuals:** `python-docx`, `Pillow`
+- **Version Control:** Git & GitHub
