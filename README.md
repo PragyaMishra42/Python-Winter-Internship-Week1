@@ -102,7 +102,7 @@ python guess_the_number.py
 1. **Functions & Dictionaries Explanation:** Concise (~100-word) explanation with Python examples and official Python 3 Tutorial links ([Defining Functions](https://docs.python.org/3/tutorial/controlflow.html#defining-functions), [Dictionaries](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)).
 2. **Menu-Driven Phone Book (`phone_book.py`):** Dictionary-based contact manager (`name -> phone number`) implemented with separate reusable functions (`add_contact`, `search_contact`, `update_contact`, `delete_contact`) inside a repeating loop.
 3. **Sentence Analysis Function (`sentence_analyzer.py`):** Reusable `analyze_sentence()` function using a dictionary to compute total word count, longest word, and case-insensitive word frequencies.
-4. **Week 3 Report (`Week3_Internship_Report.docx`):** 3-page formatted Word report with source code, genuine terminal screenshots, Colab link placeholder, and conclusion.
+4. **Week 3 Report (`Week3_Internship_Report.docx`):** 3-page formatted Word report with worked examples, testing & debugging table, source code, genuine terminal screenshots, live Colab link, and conclusion.
 
 ### Files Created
 - `phone_book.py`
