@@ -144,10 +144,9 @@ python sentence_analyzer.py
 
 ## Week 4: Mini Project – Expense Tracker
 
-**Week 4 Notebook:** `Python_Internship_Week4.ipynb` (Google Colab compatible)  
+**Live Google Colab Notebook (Week 4):** [Open Week 4 in Google Colab](https://colab.research.google.com/drive/1qUWlTupEh-zzH7foGIrs2yvhREb_4T17?usp=sharing)  
 **Week 4 Report:** `Week4_Internship_Report.docx`  
-**Sample Dataset:** `expenses.csv` (15 November 2026 sample expenses)  
-**Google Colab Link:** *Pending upload and execution — will be updated once the live Google Colab URL is available.*
+**Sample Dataset:** `expenses.csv` (15 November 2026 sample expenses)
 
 ### Objectives Completed
 1. **Menu-Driven Expense Tracker (`expense_tracker.py`):** Supports adding validated expenses (Date `YYYY-MM-DD`, non-empty Category, positive Amount), viewing all expenses, computing category-wise totals, computing monthly summaries, and exiting cleanly.
@@ -158,10 +157,24 @@ python sentence_analyzer.py
    - **Average Spending / Calendar Day:** `Rs. 324.20` (`9726.00 / 30` calendar days in November 2026)
 4. **Notebook & Report:** `Python_Internship_Week4.ipynb` (top-to-bottom runnable in Colab) and `Week4_Internship_Report.docx` (4-page report with source code, sample data, verified calculations, testing summary, screenshots, 5-line reflection, and 3 future features).
 
+### Files Created
+- `expense_tracker.py`
+- `expenses.csv`
+- `Python_Internship_Week4.ipynb`
+- `Week4_Internship_Report.docx`
+- `screenshots/expense_tracker_operations.png`
+- `screenshots/expense_tracker_summaries.png`
+
 ### How to Run Week 4 Program Locally
 ```bash
 python expense_tracker.py
 ```
+
+### Google Colab Instructions (Week 4)
+- **Direct Google Colab Link:** https://colab.research.google.com/drive/1qUWlTupEh-zzH7foGIrs2yvhREb_4T17?usp=sharing
+
+1. Open the direct Google Colab link above (or open `Python_Internship_Week4.ipynb` in [Google Colab](https://colab.research.google.com/)).
+2. Click **Connect** to start a Python 3 runtime and execute all cells top-to-bottom (`Shift + Enter`).
 
 ### Week 4 Output Screenshots
 - **Add Expense, Validation, CSV Persistence & View All (`expense_tracker.py`):**
