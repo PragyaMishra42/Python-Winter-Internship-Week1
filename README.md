@@ -24,6 +24,10 @@ Python-Winter-Internship-Week1/
 ├── phone_book.py
 ├── sentence_analyzer.py
 ├── Week3_Internship_Report.docx
+├── Python_Internship_Week4.ipynb
+├── expense_tracker.py
+├── expenses.csv
+├── Week4_Internship_Report.docx
 └── screenshots/
     ├── calculator_output.png
     ├── student_marks_output.png
@@ -31,7 +35,9 @@ Python-Winter-Internship-Week1/
     ├── student_class_analysis_output.png
     ├── guess_the_number_output.png
     ├── phone_book_output.png
-    └── sentence_analyzer_output.png
+    ├── sentence_analyzer_output.png
+    ├── expense_tracker_operations.png
+    └── expense_tracker_summaries.png
 ```
 
 ---
@@ -133,6 +139,35 @@ python sentence_analyzer.py
   ![Phone Book Program Output](screenshots/phone_book_output.png)
 - **Sentence Analyzer (`sentence_analyzer.py`):**
   ![Sentence Analyzer Output](screenshots/sentence_analyzer_output.png)
+
+---
+
+## Week 4: Mini Project – Expense Tracker
+
+**Week 4 Notebook:** `Python_Internship_Week4.ipynb` (Google Colab compatible)  
+**Week 4 Report:** `Week4_Internship_Report.docx`  
+**Sample Dataset:** `expenses.csv` (15 November 2026 sample expenses)  
+**Google Colab Link:** *Pending upload and execution — will be updated once the live Google Colab URL is available.*
+
+### Objectives Completed
+1. **Menu-Driven Expense Tracker (`expense_tracker.py`):** Supports adding validated expenses (Date `YYYY-MM-DD`, non-empty Category, positive Amount), viewing all expenses, computing category-wise totals, computing monthly summaries, and exiting cleanly.
+2. **CSV Persistence (`csv` module):** Auto-loads `expenses.csv` on startup, handles missing CSV files gracefully, and saves updated records on every addition without losing previous entries.
+3. **15 Sample Expenses & Monthly Summary (November 2026):**
+   - **Total Spent:** `Rs. 9,726.00` (across 15 records and 6 categories)
+   - **Highest Category:** `Bills` (`Rs. 2,249.00`)
+   - **Average Spending / Calendar Day:** `Rs. 324.20` (`9726.00 / 30` calendar days in November 2026)
+4. **Notebook & Report:** `Python_Internship_Week4.ipynb` (top-to-bottom runnable in Colab) and `Week4_Internship_Report.docx` (4-page report with source code, sample data, verified calculations, testing summary, screenshots, 5-line reflection, and 3 future features).
+
+### How to Run Week 4 Program Locally
+```bash
+python expense_tracker.py
+```
+
+### Week 4 Output Screenshots
+- **Add Expense, Validation, CSV Persistence & View All (`expense_tracker.py`):**
+  ![Expense Tracker Operations](screenshots/expense_tracker_operations.png)
+- **Category-Wise & Monthly Summary (`expense_tracker.py`):**
+  ![Expense Tracker Summaries](screenshots/expense_tracker_summaries.png)
 
 ---
 
