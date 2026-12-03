@@ -20,12 +20,18 @@ Python-Winter-Internship-Week1/
 ├── student_class_analysis.py
 ├── guess_the_number.py
 ├── Week2_Internship_Report_Final.docx
+├── Python_Internship_Week3.ipynb
+├── phone_book.py
+├── sentence_analyzer.py
+├── Week3_Internship_Report.docx
 └── screenshots/
     ├── calculator_output.png
     ├── student_marks_output.png
     ├── multiplication_table_output.png
     ├── student_class_analysis_output.png
-    └── guess_the_number_output.png
+    ├── guess_the_number_output.png
+    ├── phone_book_output.png
+    └── sentence_analyzer_output.png
 ```
 
 ---
@@ -84,6 +90,44 @@ python guess_the_number.py
   ![Student Class Analysis Output](screenshots/student_class_analysis_output.png)
 - **Guess the Number (`guess_the_number.py`):**
   ![Guess the Number Output](screenshots/guess_the_number_output.png)
+
+---
+
+## Week 3: Functions and Dictionaries
+
+**Week 3 Notebook:** `Python_Internship_Week3.ipynb` (Google Colab compatible)  
+**Week 3 Report:** `Week3_Internship_Report.docx`  
+**Google Colab Link:** *Pending upload and execution — will be updated once the live Google Colab URL is available.*
+
+### Objectives Completed
+1. **Functions & Dictionaries Explanation:** Concise (~100-word) explanation with Python examples and official Python 3 Tutorial links ([Defining Functions](https://docs.python.org/3/tutorial/controlflow.html#defining-functions), [Dictionaries](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)).
+2. **Menu-Driven Phone Book (`phone_book.py`):** Dictionary-based contact manager (`name -> phone number`) implemented with separate reusable functions (`add_contact`, `search_contact`, `update_contact`, `delete_contact`) inside a repeating loop.
+3. **Sentence Analysis Function (`sentence_analyzer.py`):** Reusable `analyze_sentence()` function using a dictionary to compute total word count, longest word, and case-insensitive word frequencies.
+4. **Week 3 Report (`Week3_Internship_Report.docx`):** 3-page formatted Word report with source code, genuine terminal screenshots, Colab link placeholder, and conclusion.
+
+### Files Created
+- `phone_book.py`
+- `sentence_analyzer.py`
+- `Python_Internship_Week3.ipynb`
+- `Week3_Internship_Report.docx`
+- `screenshots/phone_book_output.png`
+- `screenshots/sentence_analyzer_output.png`
+
+### Features Implemented
+- **Phone Book (`phone_book.py`):** Add, search, update, delete, and exit operations; prevents empty contact names/numbers; blocks duplicate additions; handles missing contacts and invalid menu choices gracefully.
+- **Sentence Analyzer (`sentence_analyzer.py`):** Case-insensitive word frequency dictionary, punctuation stripping, empty/whitespace sentence handling, and multi-sentence test runner.
+
+### How to Run Week 3 Programs Locally
+```bash
+python phone_book.py
+python sentence_analyzer.py
+```
+
+### Week 3 Output Screenshots
+- **Phone Book (`phone_book.py`):**
+  ![Phone Book Program Output](screenshots/phone_book_output.png)
+- **Sentence Analyzer (`sentence_analyzer.py`):**
+  ![Sentence Analyzer Output](screenshots/sentence_analyzer_output.png)
 
 ---
 
