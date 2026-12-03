@@ -95,9 +95,8 @@ python guess_the_number.py
 
 ## Week 3: Functions and Dictionaries
 
-**Week 3 Notebook:** `Python_Internship_Week3.ipynb` (Google Colab compatible)  
-**Week 3 Report:** `Week3_Internship_Report.docx`  
-**Google Colab Link:** *Pending upload and execution — will be updated once the live Google Colab URL is available.*
+**Live Google Colab Notebook (Week 3):** [Open Week 3 in Google Colab](https://colab.research.google.com/drive/1gfrYrHT3UAhLzFePTBqgl6UiV98DCCyI?usp=sharing)  
+**Week 3 Report:** `Week3_Internship_Report.docx`
 
 ### Objectives Completed
 1. **Functions & Dictionaries Explanation:** Concise (~100-word) explanation with Python examples and official Python 3 Tutorial links ([Defining Functions](https://docs.python.org/3/tutorial/controlflow.html#defining-functions), [Dictionaries](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)).
@@ -122,6 +121,12 @@ python guess_the_number.py
 python phone_book.py
 python sentence_analyzer.py
 ```
+
+### Google Colab Instructions (Week 3)
+- **Direct Google Colab Link:** https://colab.research.google.com/drive/1gfrYrHT3UAhLzFePTBqgl6UiV98DCCyI?usp=sharing
+
+1. Open the direct Google Colab link above (or open `Python_Internship_Week3.ipynb` in [Google Colab](https://colab.research.google.com/)).
+2. Click **Connect** to start a Python 3 runtime and execute all cells top-to-bottom (`Shift + Enter`).
 
 ### Week 3 Output Screenshots
 - **Phone Book (`phone_book.py`):**
